@@ -1,4 +1,4 @@
-# # Netflix Movies and TV Shows Analysis
+# Netflix Movies and TV Shows Analysis
 
 ## About Project
 This project is about analyzing Netflix Movies and TV Shows data using Google Sheets.
